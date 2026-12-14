@@ -24,46 +24,6 @@
 <meta name="twitter:title" content="Contact Blast Mechanical | Southeast Texas HVAC Service">
 <meta name="twitter:description" content="Reach Blast Mechanical by phone or email for AC repair, replacement, heating service, or a maintenance membership quote across Southeast Texas.">
 <meta name="twitter:image" content="https://blast-mech.com/assets/images/blast-og-image.jpg">
-<script>
-(function () {
-  var pages = {
-    "quote": {
-      title: "Request A System Quote | Blast Mechanical",
-      description: "Request a system quote from Blast Mechanical for AC or heating replacement. Share your ZIP code and which system you want replaced, and the team will call."
-    },
-    "iaq": {
-      title: "Request An Air Quality Evaluation | Blast Mechanical",
-      description: "Request an indoor air quality evaluation from Blast Mechanical. Describe humidity, odor, or airflow concerns, and the team will call to discuss the next step."
-    },
-    "heating-repair": {
-      title: "Request Heating Repair | Blast Mechanical",
-      description: "Request heating repair from Blast Mechanical. Describe what your furnace or heat pump is doing and your ZIP code, and the team will call about availability."
-    },
-    "schedule": {
-      title: "Request Maintenance Service | Blast Mechanical",
-      description: "Request maintenance service from Blast Mechanical. Mention a tune-up or membership, and the team will call about availability. This form does not book a visit."
-    },
-    "heating-maintenance": {
-      title: "Request Heating Maintenance | Blast Mechanical",
-      description: "Request seasonal heating maintenance from Blast Mechanical. Describe your furnace or heat pump and ZIP code. The team will call about pricing and availability."
-    }
-  };
-  var intent = new URLSearchParams(window.location.search).get("intent");
-  var page = pages[intent];
-  if (!page) return;
-  document.title = page.title;
-  var description = document.querySelector('meta[name="description"]');
-  if (description) description.setAttribute("content", page.description);
-  var ogTitle = document.querySelector('meta[property="og:title"]');
-  if (ogTitle) ogTitle.setAttribute("content", page.title);
-  var ogDescription = document.querySelector('meta[property="og:description"]');
-  if (ogDescription) ogDescription.setAttribute("content", page.description);
-  var twitterTitle = document.querySelector('meta[name="twitter:title"]');
-  if (twitterTitle) twitterTitle.setAttribute("content", page.title);
-  var twitterDescription = document.querySelector('meta[name="twitter:description"]');
-  if (twitterDescription) twitterDescription.setAttribute("content", page.description);
-})();
-</script>
 <link rel="stylesheet" href="../css/variables.css">
 <link rel="stylesheet" href="../css/components.css?v=28">
 <link rel="stylesheet" href="../css/homepage-v2.css?v=14">
@@ -102,7 +62,7 @@
   <div class="wrap" style="max-width:720px;">
     <h1>Contact Us</h1>
     <p class="contact-direct-links" style="font-size:var(--text-lg); margin-top:var(--space-2);">
-      Blast Mechanical answers residential HVAC requests by phone at <a href="tel:+12815064822">281-506-4822</a> and by email at <a href="mailto:service@blast-mech.com">service@blast-mech.com</a> for AC repair, replacement, heating, indoor air quality, and maintenance. Homeowners in East Houston, the Clear Lake/NASA Corridor, and Galveston County can send a message below for a callback. Submitting the form does not book an appointment.
+      Blast Mechanical answers residential HVAC requests by phone at <a href="tel:+12815064822">281-506-4822</a> and by email at <a href="mailto:service@blast-mech.com">service@blast-mech.com</a> for AC repair, replacement, heating, indoor air quality, and maintenance. Homeowners in East Houston, the Clear Lake/NASA Corridor, and mainland Galveston County can send a message below for a callback. Submitting the form does not book an appointment.
     </p>
     <p id="client-portal" class="contact-direct-links" style="margin-top:var(--space-2);">Existing customers can call <a href="tel:+12815064822">281-506-4822</a> for account or scheduling questions.</p>
     <p id="request-instructions" style="margin-top:var(--space-3);">Submit your name, phone number, service ZIP code, and a short description below. Our team will call you to discuss your request and confirm availability. Submitting this form does not book an appointment.</p>
