@@ -2,14 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-3FYJ43LB42"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-3FYJ43LB42');
-</script>
+<script src="/js/consent.js" defer></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <title>About Blast Mechanical | La Porte, TX HVAC Contractor</title>
@@ -25,10 +18,11 @@
 <meta name="twitter:description" content="Licensed Texas HVAC contractor (TACLA137109C) based in La Porte, serving Southeast Texas with clear diagnostics and straight answers on every visit.">
 <meta name="twitter:image" content="https://blast-mech.com/assets/images/blast-og-image.jpg">
 <link rel="stylesheet" href="../css/variables.css">
-<link rel="stylesheet" href="../css/components.css?v=28">
+<link rel="stylesheet" href="../css/components.css?v=30">
 <link rel="stylesheet" href="../css/homepage-v2.css?v=14">
 </head>
 <body class="blast-home interior-page">
+<a class="skip-link" href="#main">Skip To Main Content</a>
 
 <div class="blast-topbar">
   <div class="blast-home-wrap blast-topbar-inner">
@@ -40,11 +34,11 @@
 
 <header class="blast-home-header">
   <div class="blast-home-wrap blast-home-header-inner">
-    <a class="blast-home-logo" href="../" aria-label="Blast Mechanical home">
+    <a class="blast-home-logo" href="../" aria-label="Blast Mechanical Home">
       <img src="../assets/images/blast-logo.svg?v=5" alt="Blast Mechanical" width="340" height="130">
     </a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
-    <nav class="primary-nav" id="site-menu" aria-label="Main navigation">
+    <nav class="primary-nav" id="site-menu" aria-label="Main Navigation">
       <ul>
         <li><a href="../ac-repair/">AC Repair</a></li>
         <li><a href="../ac-replacement/">New AC Systems</a></li>
@@ -57,6 +51,7 @@
     </nav>
   </div>
 </header>
+<main id="main" class="page-main" tabindex="-1">
 
 <section class="about-intro">
   <div class="wrap about-intro-grid">
@@ -88,7 +83,7 @@
 
 <section style="padding:var(--space-6) 0;">
   <div class="wrap" style="max-width:900px;">
-    <h2>Our Promise to Homeowners</h2>
+    <h2>Our Promise To Homeowners</h2>
     <div class="grid grid-3" style="margin-top:var(--space-3);">
       <article class="card">
         <h3 style="font-size:var(--text-lg); text-transform:none;">100% Customer Satisfaction</h3>
@@ -113,6 +108,7 @@
 </section>
 
 
+</main>
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <div>
@@ -149,11 +145,17 @@
     &copy; 2026 Blast Mechanical. Residential HVAC services for Texas homeowners across East Houston/Harris County, Clear Lake/NASA Corridor, and Galveston County.
     <span class="developer-credit">Website developed by <a href="https://rivastrategies.com/" target="_blank" rel="nofollow noopener noreferrer">Riva Strategies</a> · 2026</span>
   </div>
+<nav class="footer-legal" aria-label="Legal">
+  <a href="/privacy/">Privacy Policy</a>
+  <a href="/terms/">Terms Of Service</a>
+  <a href="/accessibility/">Accessibility Statement</a>
+  <button type="button" class="bm-cookie-settings" data-cookie-settings aria-controls="bm-consent">Cookie Settings</button>
+</nav>
 </footer>
 
 
 
-<div class="site-mobile-actions" aria-label="Quick contact options">
+<div class="site-mobile-actions" aria-label="Quick Contact Options">
   <a href="tel:+12815064822">Call Now</a>
   <a href="../contact/">Request Service</a>
 </div>

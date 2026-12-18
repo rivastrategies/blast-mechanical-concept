@@ -2,14 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-3FYJ43LB42"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-3FYJ43LB42');
-</script>
+<script src="/js/consent.js" defer></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <title>HVAC Resources &amp; Guides | Blast Mechanical</title>
@@ -25,10 +18,11 @@
 <meta name="twitter:description" content="HVAC guides written for Southeast Texas homes -- Gulf Coast humidity, coastal salt air, and the local maintenance schedule that actually makes sense here.">
 <meta name="twitter:image" content="https://blast-mech.com/assets/images/blast-og-image.jpg">
 <link rel="stylesheet" href="../css/variables.css">
-<link rel="stylesheet" href="../css/components.css?v=28">
+<link rel="stylesheet" href="../css/components.css?v=30">
 <link rel="stylesheet" href="../css/homepage-v2.css?v=14">
 </head>
 <body class="blast-home interior-page">
+<a class="skip-link" href="#main">Skip To Main Content</a>
 
 
 <div class="blast-topbar">
@@ -41,11 +35,11 @@
 
 <header class="blast-home-header">
   <div class="blast-home-wrap blast-home-header-inner">
-    <a class="blast-home-logo" href="../" aria-label="Blast Mechanical home">
+    <a class="blast-home-logo" href="../" aria-label="Blast Mechanical Home">
       <img src="../assets/images/blast-logo.svg?v=5" alt="Blast Mechanical" width="340" height="130">
     </a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
-    <nav class="primary-nav" id="site-menu" aria-label="Main navigation">
+    <nav class="primary-nav" id="site-menu" aria-label="Main Navigation">
       <ul>
         <li><a href="../ac-repair/">AC Repair</a></li>
         <li><a href="../ac-replacement/">New AC Systems</a></li>
@@ -58,6 +52,7 @@
     </nav>
   </div>
 </header>
+<main id="main" class="page-main" tabindex="-1">
 
 
 <section style="padding:var(--space-6) 0;">
@@ -66,11 +61,11 @@
     <p style="font-size:var(--text-lg); margin-top:var(--space-2); color:var(--text-soft);">Blast Mechanical publishes practical HVAC guides for Southeast Texas homeowners. The articles explain how to decide between AC repair and replacement, how often to service an AC in this climate, warning signs a heating system needs repair, what the maintenance membership includes, and how Gulf Coast humidity affects indoor air quality.</p>
     <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px,1fr)); gap:var(--space-3); margin-top:var(--space-4);">
       <a href="../blog/ac-repair-vs-replacement/" class="card" style="text-decoration:none; color:inherit;">
-              <h3 style="font-size:var(--text-lg);">AC Repair vs. Replacement: How to Decide</h3>
+              <h3 style="font-size:var(--text-lg);">AC Repair Vs. Replacement: How To Decide</h3>
               <p style="color:var(--text-soft); margin-top:8px;">A clear framework for deciding whether to repair or replace your AC system, from Blast Mechanical.</p>
             </a>
 <a href="../blog/how-often-service-ac-southeast-texas/" class="card" style="text-decoration:none; color:inherit;">
-              <h3 style="font-size:var(--text-lg);">How Often Should You Service Your AC in Southeast Texas?</h3>
+              <h3 style="font-size:var(--text-lg);">How Often Should You Service Your AC In Southeast Texas?</h3>
               <p style="color:var(--text-soft); margin-top:8px;">How often Southeast Texas homeowners should schedule AC maintenance, and why the local climate matters.</p>
             </a>
 <a href="../blog/signs-heating-system-needs-repair/" class="card" style="text-decoration:none; color:inherit;">
@@ -78,11 +73,11 @@
               <p style="color:var(--text-soft); margin-top:8px;">Warning signs that your furnace or heat pump needs attention before Texas winter weather arrives.</p>
             </a>
 <a href="../blog/what-maintenance-membership-includes/" class="card" style="text-decoration:none; color:inherit;">
-              <h3 style="font-size:var(--text-lg);">What Does a Home HVAC Maintenance Membership Actually Include?</h3>
+              <h3 style="font-size:var(--text-lg);">What Does A Home HVAC Maintenance Membership Actually Include?</h3>
               <p style="color:var(--text-soft); margin-top:8px;">A plain-language breakdown of what a residential HVAC maintenance membership typically covers.</p>
             </a>
 <a href="../blog/indoor-air-quality-humidity-houston-galveston/" class="card" style="text-decoration:none; color:inherit;">
-              <h3 style="font-size:var(--text-lg);">Indoor Air Quality and Humidity in the Houston/Galveston Climate</h3>
+              <h3 style="font-size:var(--text-lg);">Indoor Air Quality And Humidity In The Houston/Galveston Climate</h3>
               <p style="color:var(--text-soft); margin-top:8px;">How Gulf Coast humidity affects indoor air quality, and what homeowners can do about it.</p>
             </a>
     </div>
@@ -90,6 +85,7 @@
 </section>
 
 
+</main>
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <div>
@@ -126,11 +122,17 @@
     &copy; 2026 Blast Mechanical. Residential HVAC services for Texas homeowners across East Houston/Harris County, Clear Lake/NASA Corridor, and Galveston County.
     <span class="developer-credit">Website developed by <a href="https://rivastrategies.com/" target="_blank" rel="nofollow noopener noreferrer">Riva Strategies</a> · 2026</span>
   </div>
+<nav class="footer-legal" aria-label="Legal">
+  <a href="/privacy/">Privacy Policy</a>
+  <a href="/terms/">Terms Of Service</a>
+  <a href="/accessibility/">Accessibility Statement</a>
+  <button type="button" class="bm-cookie-settings" data-cookie-settings aria-controls="bm-consent">Cookie Settings</button>
+</nav>
 </footer>
 
 
 
-<div class="site-mobile-actions" aria-label="Quick contact options">
+<div class="site-mobile-actions" aria-label="Quick Contact Options">
   <a href="tel:+12815064822">Call Now</a>
   <a href="../contact/">Request Service</a>
 </div>
