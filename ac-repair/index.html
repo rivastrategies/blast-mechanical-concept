@@ -2,14 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-3FYJ43LB42"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-3FYJ43LB42');
-</script>
+<script src="/js/consent.js" defer></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <title>Southeast Texas AC Repair | Blast Mechanical</title>
@@ -25,10 +18,11 @@
 <meta name="twitter:description" content="Residential AC repair across East Houston, the Clear Lake/NASA Corridor, and Galveston County. Straight answers from Blast Mechanical.">
 <meta name="twitter:image" content="https://blast-mech.com/assets/images/blast-og-image.jpg">
 <link rel="stylesheet" href="../css/variables.css">
-<link rel="stylesheet" href="../css/components.css?v=28">
+<link rel="stylesheet" href="../css/components.css?v=30">
 <link rel="stylesheet" href="../css/homepage-v2.css?v=14">
 </head>
 <body class="blast-home interior-page service-page service-cooling">
+<a class="skip-link" href="#main">Skip To Main Content</a>
 
 
 <div class="blast-topbar">
@@ -41,11 +35,11 @@
 
 <header class="blast-home-header">
   <div class="blast-home-wrap blast-home-header-inner">
-    <a class="blast-home-logo" href="../" aria-label="Blast Mechanical home">
+    <a class="blast-home-logo" href="../" aria-label="Blast Mechanical Home">
       <img src="../assets/images/blast-logo.svg?v=5" alt="Blast Mechanical" width="340" height="130">
     </a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
-    <nav class="primary-nav" id="site-menu" aria-label="Main navigation">
+    <nav class="primary-nav" id="site-menu" aria-label="Main Navigation">
       <ul>
         <li><a href="../ac-repair/">AC Repair</a></li>
         <li><a href="../ac-replacement/">New AC Systems</a></li>
@@ -58,6 +52,7 @@
     </nav>
   </div>
 </header>
+<main id="main" class="page-main" tabindex="-1">
 
 
 <!-- GEO: direct answer to the implied question in the first sentence -->
@@ -98,7 +93,7 @@
       evaporator coil, or condenser coil. Testing determines which component is actually responsible.
     </p>
 
-    <h2 style="margin-top:var(--space-5);">Cooling and Humidity Are Connected</h2>
+    <h2 style="margin-top:var(--space-5);">Cooling And Humidity Are Connected</h2>
     <p style="margin-top:var(--space-2);">
       In the Gulf Coast climate, an AC system must remove heat and moisture. A system can reach the thermostat setting and still
       leave the house humid when airflow, equipment sizing, run time, drainage, or system operation is wrong. Diagnosis should
@@ -122,22 +117,22 @@
     <div style="margin-top:var(--space-3);">
       
   <div class="card" style="margin-bottom:var(--space-2);">
-    <h3 style="text-transform:none; font-size:var(--text-lg);">How do I know if my AC needs repair instead of replacement?</h3>
+    <h3 style="text-transform:none; font-size:var(--text-lg);">How Do I Know If My AC Needs Repair Instead Of Replacement?</h3>
     <p style="margin-top:var(--space-1); color:var(--text-soft);">There is no single age or cost rule that decides every case. The decision should consider the failed component, total repair cost, system condition, refrigerant type, efficiency, comfort history, and whether the indoor and outdoor equipment remain a compatible matched system. Blast Mechanical will explain both paths when replacement deserves consideration.</p>
   </div>
 
   <div class="card" style="margin-bottom:var(--space-2);">
-    <h3 style="text-transform:none; font-size:var(--text-lg);">How fast can you get to my home?</h3>
+    <h3 style="text-transform:none; font-size:var(--text-lg);">How Fast Can You Get To My Home?</h3>
     <p style="margin-top:var(--space-1); color:var(--text-soft);">Call 281-506-4822 for the next available arrival window.</p>
   </div>
 
   <div class="card" style="margin-bottom:var(--space-2);">
-    <h3 style="text-transform:none; font-size:var(--text-lg);">What are common signs my AC needs repair?</h3>
+    <h3 style="text-transform:none; font-size:var(--text-lg);">What Are Common Signs My AC Needs Repair?</h3>
     <p style="margin-top:var(--space-1); color:var(--text-soft);">Warm air, weak airflow, repeated starts and stops, ice on the refrigerant line, water near the air handler, unusual electrical or mechanical noises, and a sudden change in cooling performance all justify a diagnostic visit.</p>
   </div>
 
   <div class="card" style="margin-bottom:var(--space-2);">
-    <h3 style="text-transform:none; font-size:var(--text-lg);">Can an older R-410A system still be repaired?</h3>
+    <h3 style="text-transform:none; font-size:var(--text-lg);">Can An Older R-410A System Still Be Repaired?</h3>
     <p style="margin-top:var(--space-1); color:var(--text-soft);">Often, yes. Repairability depends on the leak or failed component, parts availability, refrigerant requirements, system condition, and cost. New residential equipment is moving to lower-GWP refrigerants, but an existing system should be evaluated on its actual condition rather than replaced solely because its refrigerant is older.</p>
   </div>
     </div>
@@ -154,6 +149,7 @@
 </section>
 
 
+</main>
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <div>
@@ -190,11 +186,17 @@
     &copy; 2026 Blast Mechanical. Residential HVAC services for Texas homeowners across East Houston/Harris County, Clear Lake/NASA Corridor, and Galveston County.
     <span class="developer-credit">Website developed by <a href="https://rivastrategies.com/" target="_blank" rel="nofollow noopener noreferrer">Riva Strategies</a> · 2026</span>
   </div>
+<nav class="footer-legal" aria-label="Legal">
+  <a href="/privacy/">Privacy Policy</a>
+  <a href="/terms/">Terms Of Service</a>
+  <a href="/accessibility/">Accessibility Statement</a>
+  <button type="button" class="bm-cookie-settings" data-cookie-settings aria-controls="bm-consent">Cookie Settings</button>
+</nav>
 </footer>
 
 
 
-<div class="site-mobile-actions" aria-label="Quick contact options">
+<div class="site-mobile-actions" aria-label="Quick Contact Options">
   <a href="tel:+12815064822">Call Now</a>
   <a href="../contact/">Request Service</a>
 </div>
