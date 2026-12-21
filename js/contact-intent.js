@@ -1,5 +1,12 @@
 (() => {
-  const intent = new URLSearchParams(window.location.search).get("intent");
+  const readIntent = () => {
+    const hash = window.location.hash.replace(/^#/, "");
+    const hashIntent = hash ? new URLSearchParams(hash).get("intent") : null;
+    if (hashIntent) return hashIntent;
+    return new URLSearchParams(window.location.search).get("intent");
+  };
+
+  const intent = readIntent();
   const contentByIntent = {
     "heating-repair": ["Request Heating Repair", "Tell us what your heater is doing in the Service details field and enter your service ZIP code. Our team will call to discuss the problem and confirm availability; this is a callback request, not a booked appointment."],
     "heating-maintenance": ["Request Heating Maintenance", "Tell us about your furnace or heat pump in the Service details field and enter your service ZIP code. Our team will call to discuss seasonal maintenance, pricing and availability; this is a callback request, not a booked appointment."],
