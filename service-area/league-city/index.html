@@ -6,31 +6,84 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, follow">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<title>HVAC Services In League City, TX | Blast Mechanical</title>
-<meta name="description" content="Blast Mechanical provides AC repair, AC replacement, heating service, and maintenance memberships for homeowners in League City, TX.">
+<title>AC &amp; Heating Service in League City, TX | Blast Mechanical</title>
+<meta name="description" content="AC repair, heating and furnace repair, replacement, and maintenance for League City homes from Blast Mechanical. Licensed TACLA137109C. Call 281-506-4822.">
 <link rel="canonical" href="https://blast-mech.com/service-area/league-city/">
-<meta property="og:title" content="HVAC Services In League City, TX | Blast Mechanical">
-<meta property="og:description" content="Blast Mechanical provides AC repair, AC replacement, heating service, and maintenance memberships for homeowners in League City, TX.">
+<meta property="og:title" content="AC &amp; Heating Service in League City, TX | Blast Mechanical">
+<meta property="og:description" content="AC repair, heating and furnace repair, replacement, and maintenance for League City homes from Blast Mechanical. Licensed TACLA137109C. Call 281-506-4822.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://blast-mech.com/service-area/league-city/">
 <meta property="og:image" content="https://blast-mech.com/assets/images/blast-og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="HVAC Services In League City, TX | Blast Mechanical">
-<meta name="twitter:description" content="Blast Mechanical provides AC repair, AC replacement, heating service, and maintenance memberships for homeowners in League City, TX.">
+<meta name="twitter:title" content="AC &amp; Heating Service in League City, TX | Blast Mechanical">
+<meta name="twitter:description" content="AC repair, heating and furnace repair, replacement, and maintenance for League City homes from Blast Mechanical. Licensed TACLA137109C. Call 281-506-4822.">
 <meta name="twitter:image" content="https://blast-mech.com/assets/images/blast-og-image.jpg">
 <link rel="stylesheet" href="../../css/variables.css">
 <link rel="stylesheet" href="../../css/components.css?v=30">
 <link rel="stylesheet" href="../../css/homepage-v2.css?v=14">
+<style>
+  .city-hero { padding: var(--space-6) 0; }
+  .city-hero-copy { max-width: 46rem; }
+  .city-hero h1 { max-width: 100%; overflow-wrap: break-word; }
+  @media (max-width: 520px) {
+    .city-hero h1 { font-size: clamp(34px, 9.5vw, 46px) !important; line-height: 1.08; }
+  }
+  .city-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: var(--space-3); }
+  .city-trust-line { margin-top: var(--space-2); color: var(--text-soft); }
+  .city-reviews-link { display: inline-block; margin-top: var(--space-2); }
+  .city-section { padding: var(--space-6) 0; }
+  .city-section-alt { background: var(--surface); }
+  .city-wrap { max-width: 800px; }
+  .problem-grid, .service-grid, .process-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: var(--space-3);
+    margin-top: var(--space-4);
+  }
+  .problem-card, .service-card, .process-step {
+    padding: 1.2rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    background: #fff;
+  }
+  .problem-card h3, .service-card h3, .process-step h3 { margin: 0; font-size: var(--text-base); }
+  .problem-card p, .service-card p, .process-step p { margin: .55rem 0 0; color: var(--text-soft); line-height: 1.6; }
+  .process-step span {
+    display: inline-grid;
+    width: 2rem;
+    height: 2rem;
+    place-items: center;
+    margin-bottom: .5rem;
+    border-radius: 50%;
+    background: var(--orange);
+    color: #fff;
+    font-weight: 800;
+  }
+  .faq-list { margin-top: var(--space-3); }
+  .faq-list details { padding: 1rem 0; border-bottom: 1px solid var(--border); }
+  .faq-list summary { cursor: pointer; font-weight: 800; }
+  .faq-list p { margin: .75rem 0 0; color: var(--text-soft); line-height: 1.65; }
+  .staging-slot {
+    margin-top: var(--space-3);
+    padding: 1rem 1.1rem;
+    border: 2px dashed var(--orange);
+    border-radius: var(--radius-md);
+    background: #fff8ef;
+    color: #082a49 !important;
+    font-size: 1.05rem !important;
+    line-height: 1.55 !important;
+  }
+  .city-final { padding: var(--space-6) 0; text-align: center; }
+</style>
 </head>
-<body class="blast-home interior-page">
+<body class="blast-home interior-page" data-service-area="league-city">
 <a class="skip-link" href="#main">Skip To Main Content</a>
-
 
 <div class="blast-topbar">
   <div class="blast-home-wrap blast-topbar-inner">
     <strong>Licensed &amp; Insured <span aria-hidden="true">•</span> TACLA137109C</strong>
-    <a class="blast-topbar-call" href="tel:+12815064822">Call 281-506-4822 Today</a>
-    <a class="blast-topbar-action" href="../../contact/">Request Service</a>
+    <a class="blast-topbar-call" href="tel:+12815064822" data-cta-location="topbar">Call 281-506-4822 Today</a>
+    <a class="blast-topbar-action" href="../../contact/" data-cta-location="topbar">Request Service</a>
   </div>
 </div>
 
@@ -47,7 +100,7 @@
         <li><a href="../../heating-repair/">Heating</a></li>
         <li><a href="../../hvac-maintenance-membership/">Maintenance</a></li>
         <li><a href="../../indoor-air-quality/">Air Quality</a></li>
-        <li><a href="../../service-area/">Service Area</a></li>
+        <li><a href="../../service-area/" aria-current="page">Service Area</a></li>
         <li><a href="../../about/">About Us</a></li>
       </ul>
     </nav>
@@ -55,23 +108,22 @@
 </header>
 <main id="main" class="page-main" tabindex="-1">
 
-
-<section style="padding:var(--space-6) 0;">
-  <div class="wrap" style="max-width:800px;">
-    <p style="font-family:var(--font-display); color:var(--blue); font-size:var(--text-sm);">HOME / SERVICE AREA / CLEAR LAKE / NASA CORRIDOR / LEAGUE CITY</p>
-    <h1>HVAC Services In League City, TX</h1>
+<section class="city-hero">
+  <div class="wrap city-hero-copy">
+    <p style="font-family:var(--font-display); color:var(--blue); font-size:var(--text-sm);"><a href="../../">Home</a> / <a href="../../service-area/">Service Area</a> / League City</p>
+    <h1>AC Repair, Heating &amp; HVAC Service in League City, TX</h1>
     <p style="font-size:var(--text-lg); margin-top:var(--space-2);">
-      Blast Mechanical provides AC repair, AC replacement, heating service, and maintenance memberships for
-      homeowners in League City and the surrounding Clear Lake / NASA Corridor area.
+      Blast Mechanical provides AC repair, heating and furnace repair, system replacement, and HVAC maintenance for homeowners in League City, TX.
+      Call with the symptoms you are seeing, or request service for a League City address.
     </p>
-    
-    
-    <div style="margin-top:var(--space-3);">
-      <a href="tel:+12815064822" class="btn btn-call"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call 281-506-4822</a>
+    <div class="city-actions">
+      <a href="tel:+12815064822" class="btn btn-call" data-cta-location="hero">Call 281-506-4822</a>
+      <a href="../../contact/" class="btn btn-primary" data-cta-location="hero">Request Service</a>
     </div>
+    <p class="city-trust-line">Licensed &amp; Insured. Texas HVAC License TACLA137109C.</p>
+    <a class="city-reviews-link" href="../../reviews/">Read Our Google Reviews</a>
   </div>
 </section>
-
 
 <div class="trust-bar">
   <div class="wrap">
@@ -83,30 +135,110 @@
   </div>
 </div>
 
-
-<section style="padding:var(--space-6) 0;">
-  <div class="wrap" style="max-width:800px;">
-    <h2>HVAC Considerations For League City Homeowners</h2>
-    <p style="margin-top:var(--space-2); color:var(--text-soft);">Anchored by the Johnson Space Center and a strong aerospace/tech employment base, this area features a mix of established suburban neighborhoods and newer master-planned communities. Proximity to Galveston Bay brings coastal humidity that puts real demands on AC systems, particularly for larger homes with more square footage to condition.</p>
-    
-    <p style="margin-top:var(--space-2); color:var(--text-soft);">
-      We serve homeowners throughout League City, including the Bay Colony, Bay Colony West, Bayou Brae, Brittany Lakes, Centerfield Lakes, Centerpointe, Clear Creek Village, Coastal Point, Countryside, Hidden Lakes, Magnolia Creek, Mar Bella, Meadow Bend, Newport, Old League City, Rustic Oaks, Sedona, South Shore Harbour, South Shore Village, The Lakes at South Shore, The Oaks of Clear Creek, The Park on Clear Creek, The Peninsula at Clear Lake, Tuscan Lakes, Victory Lakes, Westover Park, Westwood, Whispering Lakes Ranch areas.
-    </p>
+<section class="city-section city-section-alt">
+  <div class="wrap">
+    <h2>AC And Heating Problems We Help With In League City</h2>
+    <p style="margin-top:var(--space-2); color:var(--text-soft);">League City homes range from established neighborhoods to larger newer houses. Diagnosis still starts with the symptom, not with a parts guess.</p>
+    <div class="problem-grid">
+      <article class="problem-card"><h3>Warm Or Weak Airflow</h3><p>The AC runs, but rooms stay warm or airflow at the vents feels weak.</p></article>
+      <article class="problem-card"><h3>System Will Not Start</h3><p>The thermostat calls for cooling or heat, but the indoor or outdoor equipment does not operate.</p></article>
+      <article class="problem-card"><h3>Short Cycling</h3><p>The system repeatedly starts and stops without holding a comfortable temperature.</p></article>
+      <article class="problem-card"><h3>Ice Or Water</h3><p>Ice appears on the refrigerant line or water collects near the indoor equipment.</p></article>
+      <article class="problem-card"><h3>Unusual Sounds Or Odors</h3><p>New mechanical noise, electrical odor, or excessive vibration deserves attention.</p></article>
+      <article class="problem-card"><h3>Breaker Trips</h3><p>A repeated trip can indicate an electrical or equipment fault and should not be reset continuously.</p></article>
+    </div>
+    <p style="margin-top:var(--space-3); color:var(--text-soft);">If the heat will not start, supply air stays cold, or a heat pump leans on auxiliary heat, see <a href="../../heating-repair/">Heating Repair</a>.</p>
   </div>
 </section>
 
-<section style="background:var(--surface); padding:var(--space-6) 0;">
+<section class="city-section">
   <div class="wrap">
-    <h2 style="text-align:center;">Services Available In League City</h2>
-    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:var(--space-3); margin-top:var(--space-4);">
-      <a href="../../ac-repair/" class="card" style="text-decoration:none; color:inherit;"><h3 style="font-size:var(--text-base);">AC Repair</h3></a>
-      <a href="../../ac-replacement/" class="card" style="text-decoration:none; color:inherit;"><h3 style="font-size:var(--text-base);">AC Replacement</h3></a>
-      <a href="../../heating-repair/" class="card" style="text-decoration:none; color:inherit;"><h3 style="font-size:var(--text-base);">Heating Repair</h3></a>
-      <a href="../../hvac-maintenance-membership/" class="card" style="text-decoration:none; color:inherit;"><h3 style="font-size:var(--text-base);">Maintenance Membership</h3></a>
+    <h2>What Happens When You Call</h2>
+    <div class="process-grid">
+      <article class="process-step"><span>1</span><h3>Describe The Problem</h3><p>Tell us what the system is doing and that the home is in League City.</p></article>
+      <article class="process-step"><span>2</span><h3>Schedule The Next Opening</h3><p>We will confirm the next available arrival window for your address.</p></article>
+      <article class="process-step"><span>3</span><h3>Review The Findings</h3><p>The technician explains the diagnosis and repair pricing before authorized work begins.</p></article>
     </div>
   </div>
 </section>
 
+<section class="city-section city-section-alt">
+  <div class="wrap">
+    <h2>Repair, Replace, Or Maintain</h2>
+    <div class="service-grid">
+      <article class="service-card">
+        <h3>AC And Heating Repair</h3>
+        <p>League City repair visits start with testing. See <a href="../../ac-repair/">AC Repair</a> and <a href="../../heating-repair/">Heating Repair</a>.</p>
+      </article>
+      <article class="service-card">
+        <h3>AC And Heating Replacement</h3>
+        <p>When replacement deserves consideration, Blast can explain both paths and prepare a written system quote. See <a href="../../ac-replacement/">AC Replacement</a> and <a href="../../heating-replacement/">Heating Replacement</a>.</p>
+      </article>
+      <article class="service-card">
+        <h3>Maintenance Membership</h3>
+        <p>Seasonal maintenance is available for League City homes. See the <a href="../../hvac-maintenance-membership/">HVAC Maintenance Membership</a>.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="city-section">
+  <div class="wrap city-wrap">
+    <h2>HVAC Considerations For League City Homeowners</h2>
+    <p style="margin-top:var(--space-2); color:var(--text-soft);">League City sits near Clear Lake and Galveston Bay. Coastal humidity in this city can put extra demand on residential AC systems, especially in larger homes with more square footage to condition.</p>
+    <p class="staging-slot"><strong>[SOURCE NEEDED:</strong> citable public source or client input, for example League City housing-age data or local flood and drainage information, following the Friendswood and La Porte pattern]</p>
+    <p class="staging-slot"><strong>[CLIENT TO SUPPLY:</strong> confirmation that the League City neighborhood list below is accurate]</p>
+
+    <h2 style="margin-top:var(--space-5);">League City Neighborhoods We Serve</h2>
+    <p style="margin-top:var(--space-2); color:var(--text-soft);">We serve homeowners throughout League City, including the Bay Colony, Bay Colony West, Bayou Brae, Brittany Lakes, Centerfield Lakes, Centerpointe, Clear Creek Village, Coastal Point, Countryside, Hidden Lakes, Magnolia Creek, Mar Bella, Meadow Bend, Newport, Old League City, Rustic Oaks, Sedona, South Shore Harbour, South Shore Village, The Lakes at South Shore, The Oaks of Clear Creek, The Park on Clear Creek, The Peninsula at Clear Lake, Tuscan Lakes, Victory Lakes, Westover Park, Westwood, and Whispering Lakes Ranch areas.</p>
+
+    <h2 style="margin-top:var(--space-5);">Nearby Pages</h2>
+    <p style="margin-top:var(--space-2); color:var(--text-soft);">See the <a href="../../service-area/">Service Area</a> hub and <a href="../../service-area/friendswood/">HVAC Service In Friendswood</a>.</p>
+
+    <h2 style="margin-top:var(--space-5);">League City Local Proof</h2>
+    <p class="staging-slot"><strong>[CLIENT TO SUPPLY:</strong> real review or project tied to League City, if available]</p>
+    <p style="margin-top:var(--space-2); color:var(--text-soft);">Customer feedback is collected on the <a href="../../reviews/">Reviews</a> page.</p>
+  </div>
+</section>
+
+<section class="city-section city-section-alt">
+  <div class="wrap city-wrap">
+    <h2>League City HVAC FAQ</h2>
+    <div class="faq-list">
+      <details>
+        <summary>Do You Repair AC Systems In League City?</summary>
+        <p>Yes. Blast Mechanical provides residential AC repair for League City homes. Call 281-506-4822 or request service. See <a href="../../ac-repair/">AC Repair</a>.</p>
+      </details>
+      <details>
+        <summary>Do You Repair Heating And Furnace Systems In League City?</summary>
+        <p>Yes. Blast Mechanical repairs furnaces, heat pumps, and related heating equipment for League City homeowners. See <a href="../../heating-repair/">Heating Repair</a>.</p>
+      </details>
+      <details>
+        <summary>Can You Replace An AC System In A League City Home?</summary>
+        <p>Yes. When replacement deserves consideration, Blast can explain repair and replacement paths and prepare a written system quote. See <a href="../../ac-replacement/">AC Replacement</a>.</p>
+      </details>
+      <details>
+        <summary>Do You Offer A Maintenance Membership In League City?</summary>
+        <p>Yes. League City homeowners can review the <a href="../../hvac-maintenance-membership/">HVAC Maintenance Membership</a> and request service.</p>
+      </details>
+      <details>
+        <summary>Is Blast Mechanical Licensed And Insured?</summary>
+        <p>Blast Mechanical publicly operates under Texas HVAC License TACLA137109C and states that it is licensed and insured.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="city-final">
+  <div class="wrap">
+    <h2>Need AC Or Heating Service In League City?</h2>
+    <p style="margin-top:var(--space-2);">Call Blast Mechanical, describe the problem, and ask for the next available arrival window.</p>
+    <div class="city-actions" style="justify-content:center;">
+      <a href="tel:+12815064822" class="btn btn-call" data-cta-location="final_cta">Call 281-506-4822</a>
+      <a href="../../contact/" class="btn btn-primary" data-cta-location="final_cta">Request Service</a>
+    </div>
+  </div>
+</section>
 
 </main>
 <footer class="site-footer">
@@ -153,8 +285,6 @@
 </nav>
 </footer>
 
-
-
 <div class="site-mobile-actions" aria-label="Quick Contact Options">
   <a href="tel:+12815064822">Call Now</a>
   <a href="../../contact/">Request Service</a>
@@ -188,6 +318,19 @@
 }
 </script>
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Do You Repair AC Systems In League City?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Blast Mechanical provides residential AC repair for League City homes. Call 281-506-4822 or request service."}},
+    {"@type": "Question", "name": "Do You Repair Heating And Furnace Systems In League City?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Blast Mechanical repairs furnaces, heat pumps, and related heating equipment for League City homeowners."}},
+    {"@type": "Question", "name": "Can You Replace An AC System In A League City Home?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. When replacement deserves consideration, Blast can explain repair and replacement paths and prepare a written system quote."}},
+    {"@type": "Question", "name": "Do You Offer A Maintenance Membership In League City?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. League City homeowners can review the HVAC Maintenance Membership and request service."}},
+    {"@type": "Question", "name": "Is Blast Mechanical Licensed And Insured?", "acceptedAnswer": {"@type": "Answer", "text": "Blast Mechanical publicly operates under Texas HVAC License TACLA137109C and states that it is licensed and insured."}}
+  ]
+}
+</script>
 
 <script type="application/ld+json">
 {
@@ -196,8 +339,7 @@
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://blast-mech.com/"},
     {"@type": "ListItem", "position": 2, "name": "Service Area", "item": "https://blast-mech.com/service-area/"},
-    {"@type": "ListItem", "position": 3, "name": "Clear Lake / NASA Corridor", "item": "https://blast-mech.com/service-area/clear-lake-nasa-corridor/"},
-    {"@type": "ListItem", "position": 4, "name": "League City", "item": "https://blast-mech.com/service-area/league-city/"}
+    {"@type": "ListItem", "position": 3, "name": "League City", "item": "https://blast-mech.com/service-area/league-city/"}
   ]
 }
 </script>

@@ -9,6 +9,7 @@
   var GOOGLE_ADS_ID = "AW-18440794915";
   var GOOGLE_ADS_PHONE_CONVERSION = "AW-18440794915/yBEUCMqi2q8dEKPmoNlE";
   var METRICOOL_HASH = "25adffbbeb47b7ae7daa91c0a18938e4";
+  var META_PIXEL_ID = "2292473968310358";
   var COOKIE_NAME = "bm_cookie_consent";
   var MAX_AGE_SECONDS = 180 * 24 * 60 * 60;
   var PUBLISHED_PHONE = "281-506-4822";
@@ -50,7 +51,7 @@
     names.forEach(function (cookie) {
       var name = cookie.split("=")[0].trim();
       if (!name || name === COOKIE_NAME) return;
-      var analyticsCookie = /^(?:_ga|_gid|_gat|_gcl|_gac|FPID|FPLC|_dc_gtm)/.test(name) || /metricool/i.test(name);
+      var analyticsCookie = /^(?:_ga|_gid|_gat|_gcl|_gac|FPID|FPLC|_dc_gtm|_fbp|_fbc)/.test(name) || /metricool/i.test(name);
       if (!analyticsCookie) return;
       domains.forEach(function (domain) {
         var base = name + "=; Max-Age=0; Expires=Thu, 01 Jan 1970 00:00:00 GMT; Path=/";
@@ -94,6 +95,29 @@
     document.head.appendChild(script);
   }
 
+  function loadMetaPixel() {
+    if (choice !== "accept") return;
+    if (window.__bmMetaPixelLoaded) return;
+    window.__bmMetaPixelLoaded = true;
+    if (!window.fbq) {
+      var fbq = function () {
+        fbq.callMethod ? fbq.callMethod.apply(fbq, arguments) : fbq.queue.push(arguments);
+      };
+      window.fbq = fbq;
+      if (!window._fbq) window._fbq = fbq;
+      fbq.push = fbq;
+      fbq.loaded = true;
+      fbq.version = "2.0";
+      fbq.queue = [];
+      var script = document.createElement("script");
+      script.async = true;
+      script.src = "https://connect.facebook.net/en_US/fbevents.js";
+      document.head.appendChild(script);
+    }
+    window.fbq("init", META_PIXEL_ID);
+    window.fbq("track", "PageView");
+  }
+
   function loadTrackers() {
     if (window.__bmTrackersLoaded) return;
     if (choice !== "accept") return;
@@ -114,6 +138,7 @@
     script.async = true;
     script.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(GA_MEASUREMENT_ID);
     document.head.appendChild(script);
+    loadMetaPixel();
     document.dispatchEvent(new CustomEvent("bm:consent-granted"));
   }
 
