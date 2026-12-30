@@ -1,0 +1,56 @@
+# Blast Mechanical
+
+> Blast Mechanical is a residential HVAC company based in La Porte, Texas. It provides AC repair, system replacement, heating service, indoor air quality help, and maintenance for homeowners in Angleton, East Houston, the Clear Lake/NASA Corridor, and mainland Galveston County.
+
+## Contact
+
+- Business: Blast Mechanical
+- Base: La Porte, Texas
+- Phone: 281-506-4822
+- Email: service@blast-mech.com
+- Website: https://blast-mech.com/
+- Contact page: https://blast-mech.com/contact/
+- New requests: send your name, phone number, service ZIP code, and a short description. The team calls back to discuss the request and confirm availability. Submitting the form does not book an appointment.
+
+## Services
+
+- [AC Repair](https://blast-mech.com/ac-repair/): Residential air conditioning repair.
+- [AC Replacement](https://blast-mech.com/ac-replacement/): Replacement of residential air conditioning systems.
+- [Heating Repair](https://blast-mech.com/heating-repair/): Diagnosis of furnace and heat pump problems. Blast Mechanical identifies the system type and the failed component, then states the repair price before any work is authorized.
+- [Heating Replacement](https://blast-mech.com/heating-replacement/): Residential heat-pump, electric-heat, and gas-furnace replacements. Blast Mechanical provides a written system quote with the proposed equipment and scope before installation is authorized.
+- [Seasonal Heating Maintenance](https://blast-mech.com/heating-maintenance/): Seasonal furnace and heat pump maintenance. A request confirms availability and does not book an appointment.
+- [HVAC Maintenance Membership](https://blast-mech.com/hvac-maintenance-membership/): Annual Blast Comfort Membership with one spring cooling visit and one fall heating visit. Repairs are not included in the annual price.
+- [Indoor Air Quality](https://blast-mech.com/indoor-air-quality/): Evaluation of indoor air quality concerns such as excess humidity, airborne particles, odors, and airflow.
+- [Emergency HVAC Repair](https://blast-mech.com/emergency-hvac-repair/): Guidance for urgent AC and heating problems. Call 281-506-4822 for the next available arrival window.
+
+## Service Area
+
+Blast Mechanical serves homeowners in Angleton, East Houston/Harris County, the Clear Lake/NASA Corridor, and mainland Galveston County. Coverage in Alvin is partial; call to confirm coverage for a specific address before scheduling.
+
+- [Service Area Overview](https://blast-mech.com/service-area/): Overview of the areas Blast Mechanical serves.
+- [La Porte](https://blast-mech.com/service-area/la-porte/): HVAC services in La Porte, the home base of Blast Mechanical.
+- [Friendswood](https://blast-mech.com/service-area/friendswood/): AC repair and heating service in Friendswood.
+- [Angleton](https://blast-mech.com/service-area/angleton/): AC repair in Angleton.
+- [Alvin](https://blast-mech.com/service-area/alvin/): Partial coverage in Alvin.
+- [Kemah](https://blast-mech.com/service-area/kemah/): HVAC services in Kemah.
+- [La Marque](https://blast-mech.com/service-area/la-marque/): AC repair and HVAC service in La Marque.
+- [Santa Fe](https://blast-mech.com/service-area/santa-fe/): HVAC services in Santa Fe.
+- [Shoreacres](https://blast-mech.com/service-area/shoreacres/): HVAC services in Shoreacres.
+- [Texas City](https://blast-mech.com/service-area/texas-city/): AC repair and HVAC service in Texas City.
+
+## Homeowner Guides
+
+- [HVAC Resources and Guides](https://blast-mech.com/blog/): Index of Blast Mechanical guides.
+- [Signs Your Heating System Needs Repair](https://blast-mech.com/blog/signs-heating-system-needs-repair/): Guide to heating system warning signs.
+- [AC Repair Vs. Replacement](https://blast-mech.com/blog/ac-repair-vs-replacement/): Guide to deciding between AC repair and replacement.
+- [How Often To Service Your AC In Texas](https://blast-mech.com/blog/how-often-service-ac-southeast-texas/): Guide to AC service frequency in Texas.
+- [Indoor Air Quality In Houston/Galveston](https://blast-mech.com/blog/indoor-air-quality-humidity-houston-galveston/): Guide to indoor air quality in Houston and Galveston.
+- [What's Included In An HVAC Membership](https://blast-mech.com/blog/what-maintenance-membership-includes/): Guide to the HVAC maintenance membership.
+
+## Optional
+
+- [About Blast Mechanical](https://blast-mech.com/about/): About the company.
+- [HVAC Financing](https://blast-mech.com/financing/): Ask Blast Mechanical whether financing is currently available for your project.
+- [Customer Reviews](https://blast-mech.com/reviews/): Link to Blast Mechanical customer reviews on Google.
+- [News](https://blast-mech.com/news/): Blast Mechanical news.
+- [Sitemap](https://blast-mech.com/sitemap.xml)
