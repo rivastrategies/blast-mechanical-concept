@@ -501,6 +501,25 @@ body.blast-home.interior-page .page-main > .blast-news-hero h1 {
   font-size: var(--text-sm);
   font-weight: 800;
 }
+.blast-news-service-path {
+  padding: 0 0 var(--space-6);
+}
+.blast-news-service-path h2 {
+  font-size: clamp(29px, 2.8vw, var(--text-xl));
+  text-transform: none;
+}
+.blast-news-service-path p {
+  margin-top: var(--space-2);
+  color: var(--text-soft);
+}
+.blast-news-service-path p a {
+  color: var(--blue);
+  font-weight: 800;
+}
+.blast-news-service-path p a:hover,
+.blast-news-service-path p a:focus-visible {
+  color: var(--blue-deep);
+}
 
 .blast-help-section {
   position: relative;
