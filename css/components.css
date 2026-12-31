@@ -886,6 +886,17 @@ div[style*="color:var(--warning)"] {
   color: rgba(255,255,255,0.9);
   font-size: 18px;
 }
+.about-intro-copy a,
+.about-fact a {
+  color: #87d0ff;
+  font-weight: 700;
+}
+.about-intro-copy a:hover,
+.about-intro-copy a:focus-visible,
+.about-fact a:hover,
+.about-fact a:focus-visible {
+  color: #fff;
+}
 
 .review-status-grid {
   display: grid;
